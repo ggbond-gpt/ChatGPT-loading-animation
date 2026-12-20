@@ -1,0 +1,11 @@
+/build/
+/tests/out/
+__pycache__/
+*.pyc
+*.pdb
+*.user
+*.suo
+.env*
+.vs/
+*.lnk
+/CLAUDE.md
